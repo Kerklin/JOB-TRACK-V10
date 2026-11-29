@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "",
-    "muted": "2026-11-22T3"
+    "muted": "2026-11-29T0"
    },
    "ReliefWeb · housing": {
     "last_ok": "",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-11-22",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-11-22",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -62,7 +62,7 @@
     "muted": "2026-11-28T3"
    },
    "My link 1": {
-    "last_ok": "2026-11-22",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "My link 2": {
@@ -71,13 +71,24 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-11-28",
+  "maint": "2026-11-29",
   "vcheck": "2026-11-24",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ]
  },
  "jobs": [
+  {
+   "title": "WatHab Energy Project Manager",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795842091663",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (10 points)",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29"
+  },
   {
    "title": "E T Consultant – Infrastructure Investment, Kyiv",
    "info": "via UNjobs · infrastructure projects",
@@ -307,7 +318,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-21"
+   "checked": "2026-11-29"
   },
   {
    "title": "EHS Design and Engineering Integration Lead, San Jose, California, United States",
@@ -318,7 +329,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-21"
+   "checked": "2026-11-29"
   },
   {
    "title": "Civil Engineer",
@@ -1041,10 +1052,10 @@
    "link": "https://unjobs.org/vacancies/1793887285422",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (9 points)",
+   "note": "Posting removed (checked 2026-11-29)",
    "found": "2026-11-05",
-   "status": "open",
-   "checked": "2026-11-20"
+   "status": "removed",
+   "checked": "2026-11-29"
   },
   {
    "title": "Project Manager (Infrastructure), Colombo, Sri Lanka",
@@ -1506,7 +1517,7 @@
    "note": "Found automatically (7 points)",
    "found": "2026-10-29",
    "status": "open",
-   "checked": "2026-11-20"
+   "checked": "2026-11-29"
   },
   {
    "title": "Civil Engineer (Project Management and Construction Supervision)",
@@ -1517,7 +1528,7 @@
    "note": "Found automatically (12 points)",
    "found": "2026-10-29",
    "status": "open",
-   "checked": "2026-11-20"
+   "checked": "2026-11-29"
   },
   {
    "title": "Infrastructure Field Engineer (Consultant), Mykolaiv",
@@ -1605,7 +1616,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-10-28",
    "status": "open",
-   "checked": "2026-11-20"
+   "checked": "2026-11-29"
   },
   {
    "title": "WASH & Rehabilitation Officer (Roster), Hassakah, Syria",
@@ -2254,7 +2265,7 @@
    "note": "Found automatically (7 points)",
    "found": "2026-10-17",
    "status": "open",
-   "checked": "2026-11-20"
+   "checked": "2026-11-29"
   },
   {
    "title": "Civil Engineer/Architect – BiH",
@@ -2606,7 +2617,7 @@
    "note": "Found automatically (11 points)",
    "found": "2026-10-09",
    "status": "open",
-   "checked": "2026-11-20"
+   "checked": "2026-11-29"
   },
   {
    "title": "WASH Supervisor - Tyre, Tyre, Lebanon",
@@ -2840,17 +2851,6 @@
    "checked": "2026-11-12"
   },
   {
-   "title": "International Urban Design Lead Expert",
-   "info": "via unvacancies · UN-Habitat",
-   "link": "https://unvacancies.org/jobs/international-urban-design-lead-expert-t-285835",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Found automatically (6 points)",
-   "found": "2026-10-06",
-   "status": "open",
-   "checked": "2026-11-20"
-  },
-  {
    "title": "Commercial Project Manager (m/f/d), Sarajevo, Bosnia and Herzegovina",
    "info": "via UNjobs · Bosnia and Herzegovina",
    "link": "https://unjobs.org/vacancies/1778607480538",
@@ -2859,7 +2859,7 @@
    "note": "Found automatically (11 points)",
    "found": "2026-10-06",
    "status": "open",
-   "checked": "2026-11-20"
+   "checked": "2026-11-29"
   },
   {
    "title": "Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum",
@@ -2870,7 +2870,7 @@
    "note": "Found automatically (19 points)",
    "found": "2026-10-06",
    "status": "open",
-   "checked": "2026-11-20"
+   "checked": "2026-11-29"
   },
   {
    "title": "Senior Mechanical Engineer - Thermophotovoltaic Hardware & Manufacturing, San Jose, California, United States",
@@ -2893,28 +2893,6 @@
    "found": "2026-10-06",
    "status": "open",
    "checked": "2026-11-22"
-  },
-  {
-   "title": "Shelter and WaSH Technical Assistant Yemen Hodeidah (National)",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791109153877",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-10-14)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-14"
-  },
-  {
-   "title": "Shelter and WaSH Officer Yemen Hodeidah (National)",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791109153601",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-10-14)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-14"
   },
   {
    "title": "Wash & Shelter Coordinator CAR Bouar",
@@ -2976,28 +2954,6 @@
    "info": "UNOPS for UN-Habitat · Damascus · IICA-2",
    "link": "https://unvacancies.org/jobs/organization/unops",
    "deadline": "2026-10-30",
-   "fit": "Medium",
-   "note": "Deadline from listing – confirm",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "2026-11-22"
-  },
-  {
-   "title": "International Urban Design Lead Expert",
-   "info": "UN-Habitat · Remote / Baku · consultancy",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-14",
    "fit": "Medium",
    "note": "Deadline from listing – confirm",
    "found": "2026-10-05",
@@ -3192,28 +3148,6 @@
    "checked": ""
   },
   {
-   "title": "National Lead Consultant – Field Implementation, Coordination and QA, EU4People Social Protection",
-   "info": "UNICEF · BiH, remote with travel",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "National consultancy in BiH – eligible. Links to your CSW work",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "National Consultants for Field Implementation, EU4People Social Protection",
-   "info": "UNICEF · Sarajevo",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Low",
-   "note": "Social protection, not construction",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
    "title": "Director, Europe Sustainable Infrastructure, Energy",
    "info": "EBRD · Warsaw / Kyiv / Belgrade / London",
    "link": "https://www.impactpool.org/jobs/c/jobs-at-ebrd",
@@ -3223,61 +3157,6 @@
    "found": "2026-10-05",
    "status": "open",
    "checked": "2026-11-27"
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Construction Engineer – UNICEF Côte d'Ivoire (UN Volunteer)",
-   "info": "UNV · Korhogo",
-   "link": "https://www.impactpool.org/jobs/1239099",
-   "deadline": "2026-10-13",
-   "fit": "Low",
-   "note": "Junior UNV, French. Listings disagree on national vs international",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Project Officer (Displacement Management)",
-   "info": "IOM · Antananarivo · P",
-   "link": "https://www.iom.int/Zc8",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Displacement/CCCM focus. French likely",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Technical Supervisor (Engineering/Architecture)",
-   "info": "UN-Habitat · Niterói, Brazil",
-   "link": "https://unvacancies.org/jobs/function/engineering",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Procurement Advisor",
-   "info": "UN-Habitat · Rio de Janeiro",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-10",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
