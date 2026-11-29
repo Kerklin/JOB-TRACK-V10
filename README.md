@@ -2,13 +2,15 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**97 open jobs** (🟢 27 · 🟡 56 · ⚪ 14) · updated 2026-11-29 · checks every 5 minutes · sources working today: 6 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**101 open jobs** (🟢 29 · 🟡 58 · ⚪ 14) · updated 2026-11-29 · checks every 5 minutes · sources working today: 6 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | 15 days | 🟢 High | Needs stručni ispit (you have it) + civil engineering degree (yours is architecture) |
+| [Individual Consultants for the development of the WASH Emergency Response Roster for deployment to various locations in Mozambique (Open to Mozambican nationals only)](https://unjobs.org/vacancies/1795971642416) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (10 points) |
+| [Energy Engineer, Kiribati](https://unjobs.org/vacancies/1795850270451) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (13 points) |
 | [WatHab Energy Project Manager](https://unjobs.org/vacancies/1795842091663) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (10 points) |
 | [WaSH Field Officer (Infrastructure background), Tyre, Lebanon](https://unjobs.org/vacancies/1795755649728) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (13 points) |
 | [Construction Management Associate Engineer, Tshikapa, Democratic Republic of Congo](https://unjobs.org/vacancies/1795514494018) | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (10 points) |
@@ -41,6 +43,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Senior Project Manager (Infrastructure), N'Djamena, Chad](https://unjobs.org/vacancies/1795514494559) | via UNjobs · infrastructure projects | 2026-12-09 | 10 days | 🟡 Medium | Found automatically (7 points) |
 | [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 18 days | 🟡 Medium | Found automatically (6 points) |
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via My link 2 | 2026-12-31 | 32 days | 🟡 Medium | Found automatically (7 points) |
+| [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1795953642710) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
+| [WASH ADVISOR, ADEN, YEMEN](https://unjobs.org/vacancies/1795928512176) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (9 points) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg](https://unjobs.org/vacancies/1795890131421) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (6 points) |
 | [E T Consultant – Infrastructure Investment, Kyiv](https://unjobs.org/vacancies/1795755690002) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Water Infrastructure Specialist, Nairobi](https://unjobs.org/vacancies/1795582892400) | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (9 points) |
