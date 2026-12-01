@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "",
-    "muted": "2026-11-30T0"
+    "muted": "2026-12-01T2"
    },
    "ReliefWeb · housing": {
     "last_ok": "",
@@ -30,7 +30,7 @@
     "muted": "2026-11-30T1"
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -47,7 +47,7 @@
    },
    "UNjobs · construction": {
     "last_ok": "2026-11-30",
-    "muted": ""
+    "muted": "2026-12-01T2"
    },
    "UNjobs · infrastructure projects": {
     "last_ok": "2026-12-01",
@@ -62,7 +62,7 @@
     "muted": "2026-11-30T1"
    },
    "My link 1": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "My link 2": {
@@ -78,6 +78,50 @@
   ]
  },
  "jobs": [
+  {
+   "title": "Facilities Management Assistant (Architecture)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/facilities-management-assistant-architecture-N-289343",
+   "deadline": "2026-12-06",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-01",
+   "status": "open",
+   "checked": "2026-12-01"
+  },
+  {
+   "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/site-engineer-limited-duration-contract-ldc-area-office-jerusalem-for-internal-external-candidates-p-A-289088",
+   "deadline": "2026-12-13",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-01",
+   "status": "open",
+   "checked": "2026-12-01"
+  },
+  {
+   "title": "Site Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/site-engineer-N-289220",
+   "deadline": "2026-12-06",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-01",
+   "status": "open",
+   "checked": "2026-12-01"
+  },
+  {
+   "title": "Cloud Infrastructure and DevOps Engineer – Multi-Hazard Early Warning Platform",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/cloud-infrastructure-and-devops-engineer-multi-hazard-early-warning-platform-21274439",
+   "deadline": "2026-12-14",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-01",
+   "status": "open",
+   "checked": "2026-12-01"
+  },
   {
    "title": "Project Manager (Transactional), Brasília",
    "info": "via UNjobs · infrastructure projects",
@@ -3179,6 +3223,127 @@
    "found": "2026-10-05",
    "status": "open",
    "checked": "2026-11-27"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "International Urban Design Lead Expert",
+   "info": "UN-Habitat · Remote / Baku · consultancy",
+   "link": "https://unvacancies.org/jobs/organization/un-habitat",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Deadline from listing – confirm",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Construction Project Manager – 12-month fixed term",
+   "info": "Lidl Ireland · Dublin",
+   "link": "https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "EU work permit needed",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Junior Housing and Urban Development Analyst",
+   "info": "UN-Habitat · Montreal · IICA-1",
+   "link": "https://unhabitat.org/join-us",
+   "deadline": "2026-10-15",
+   "fit": "Low",
+   "note": "Junior – you're overqualified",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Construction Engineer – UNICEF Côte d'Ivoire (UN Volunteer)",
+   "info": "UNV · Korhogo",
+   "link": "https://www.impactpool.org/jobs/1239099",
+   "deadline": "2026-10-13",
+   "fit": "Low",
+   "note": "Junior UNV, French. Listings disagree on national vs international",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Project Officer (Displacement Management)",
+   "info": "IOM · Antananarivo · P",
+   "link": "https://www.iom.int/Zc8",
+   "deadline": "2026-10-08",
+   "fit": "Low",
+   "note": "Displacement/CCCM focus. French likely",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "National Lead Consultant – Field Implementation, Coordination and QA, EU4People Social Protection",
+   "info": "UNICEF · BiH, remote with travel",
+   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "National consultancy in BiH – eligible. Links to your CSW work",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "National Consultants for Field Implementation, EU4People Social Protection",
+   "info": "UNICEF · Sarajevo",
+   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
+   "deadline": "2026-10-14",
+   "fit": "Low",
+   "note": "Social protection, not construction",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Technical Supervisor (Engineering/Architecture)",
+   "info": "UN-Habitat · Niterói, Brazil",
+   "link": "https://unvacancies.org/jobs/function/engineering",
+   "deadline": "2026-10-08",
+   "fit": "Low",
+   "note": "Portuguese likely required",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Procurement Advisor",
+   "info": "UN-Habitat · Rio de Janeiro",
+   "link": "https://unvacancies.org/jobs/organization/un-habitat",
+   "deadline": "2026-10-10",
+   "fit": "Low",
+   "note": "Portuguese likely required",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
