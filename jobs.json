@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "",
-    "muted": "2026-12-01T2"
+    "muted": "2026-12-02T2"
    },
    "ReliefWeb · housing": {
     "last_ok": "",
@@ -30,7 +30,7 @@
     "muted": "2026-11-30T1"
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,8 +46,8 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-11-30",
-    "muted": "2026-12-01T2"
+    "last_ok": "2026-12-02",
+    "muted": ""
    },
    "UNjobs · infrastructure projects": {
     "last_ok": "2026-12-01",
@@ -62,7 +62,7 @@
     "muted": "2026-11-30T1"
    },
    "My link 1": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "My link 2": {
@@ -71,13 +71,35 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-01",
+  "maint": "2026-12-02",
   "vcheck": "2026-12-01",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ]
  },
  "jobs": [
+  {
+   "title": "Senior Engineer, Infrastructure",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/senior-engineer-infrastructure-OPS-5325",
+   "deadline": "2026-12-07",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-02",
+   "status": "open",
+   "checked": "2026-12-02"
+  },
+  {
+   "title": "Program Assistant (WASH and Infrastructure), Marsabit Country, Kenya",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796212866820",
+   "deadline": "2026-12-10",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-02",
+   "status": "open",
+   "checked": "2026-12-02"
+  },
   {
    "title": "Facilities Management Assistant (Architecture)",
    "info": "via unvacancies · engineering",
@@ -348,10 +370,10 @@
    "link": "https://unjobs.org/vacancies/1795161687376",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Civil Engineer",
@@ -359,10 +381,10 @@
    "link": "https://unjobs.org/vacancies/1795190488255",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (7 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Civil Engineer, Harare",
@@ -373,7 +395,7 @@
    "note": "Found automatically (5 points)",
    "found": "2026-11-22",
    "status": "open",
-   "checked": "2026-11-22"
+   "checked": "2026-12-02"
   },
   {
    "title": "Field Engineer, Malakal, Rumbek, Rubkona & Twic, Juba",
@@ -384,7 +406,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-22",
    "status": "open",
-   "checked": "2026-11-22"
+   "checked": "2026-12-02"
   },
   {
    "title": "Senior Project Manager (Infrastructure)",
@@ -395,7 +417,7 @@
    "note": "Found automatically (7 points)",
    "found": "2026-11-22",
    "status": "open",
-   "checked": "2026-11-22"
+   "checked": "2026-12-02"
   },
   {
    "title": "Senior Project Manager (Infrastructure)",
@@ -403,10 +425,10 @@
    "link": "https://unjobs.org/vacancies/1795089687646",
    "deadline": "2026-11-29",
    "fit": "Medium",
-   "note": "Found automatically (7 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Market Infrastructure Specialist - Financials team",
@@ -417,7 +439,7 @@
    "note": "Found automatically (8 points)",
    "found": "2026-11-22",
    "status": "open",
-   "checked": "2026-11-22"
+   "checked": "2026-12-02"
   },
   {
    "title": "Construction Management Engineer",
@@ -425,10 +447,10 @@
    "link": "https://unjobs.org/vacancies/1795161687773",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Construction Management Engineer",
@@ -2642,17 +2664,6 @@
    "checked": "2026-10-26"
   },
   {
-   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791882791098",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-13",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
    "title": "Technical support for WASH in Schools and Systems Strengthening, Madhesh Province (National, Office based with travel), 6 months, Janakpur, Nepal",
    "info": "via UNICEF · construction",
    "link": "https://jobs.unicef.org/en-us/job/596270/technical-support-for-wash-in-schools-and-systems-strengthening-madhesh-province-national-office-based-with-travel-6-months-janakpur-nepal",
@@ -2717,17 +2728,6 @@
    "found": "2026-10-12",
    "status": "removed",
    "checked": "2026-11-01"
-  },
-  {
-   "title": "Shelter and Settlement Team Leader, Cox's Bazar, Bangladesh",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791602789331",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-10",
-   "status": "removed",
-   "checked": "2026-10-17"
   },
   {
    "title": "Shelter and Settlement Coordinator (Shelter, WASH and Infrastructure Coordinator), Beirut",
@@ -2840,50 +2840,6 @@
    "checked": "2026-11-25"
   },
   {
-   "title": "Technical Expert for District Heating (WASH), Kyiv",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791439395420",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
-   "title": "Senior Expert for Water Utilities and District Heating (WASH), Kyiv",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791439391453",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
-   "title": "Vodokanal Cell Lead (WASH), Kyiv",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791439391194",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
-   "title": "Shelter and Settlement Team Leader, Cox's Bazar, Bangladesh",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791394751777",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
    "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Nablus- For Internal & External Candidates",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/site-engineer-limited-duration-contract-ldc-area-office-nablus-for-internal-external-candidates-grad-A-285925",
@@ -2893,17 +2849,6 @@
    "found": "2026-10-07",
    "status": "open",
    "checked": "2026-11-27"
-  },
-  {
-   "title": "ENGINEER, P4",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791352896943",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-07",
-   "status": "removed",
-   "checked": "2026-10-17"
   },
   {
    "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Nablus- For Internal & External Candidates-Grade, E",
@@ -3225,125 +3170,15 @@
    "checked": "2026-11-27"
   },
   {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "International Urban Design Lead Expert",
-   "info": "UN-Habitat · Remote / Baku · consultancy",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Deadline from listing – confirm",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
    "title": "Construction Project Manager – 12-month fixed term",
    "info": "Lidl Ireland · Dublin",
    "link": "https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402",
    "deadline": "",
    "fit": "Medium",
-   "note": "EU work permit needed",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Junior Housing and Urban Development Analyst",
-   "info": "UN-Habitat · Montreal · IICA-1",
-   "link": "https://unhabitat.org/join-us",
-   "deadline": "2026-10-15",
-   "fit": "Low",
-   "note": "Junior – you're overqualified",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Construction Engineer – UNICEF Côte d'Ivoire (UN Volunteer)",
-   "info": "UNV · Korhogo",
-   "link": "https://www.impactpool.org/jobs/1239099",
-   "deadline": "2026-10-13",
-   "fit": "Low",
-   "note": "Junior UNV, French. Listings disagree on national vs international",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Project Officer (Displacement Management)",
-   "info": "IOM · Antananarivo · P",
-   "link": "https://www.iom.int/Zc8",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Displacement/CCCM focus. French likely",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "National Lead Consultant – Field Implementation, Coordination and QA, EU4People Social Protection",
-   "info": "UNICEF · BiH, remote with travel",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "National consultancy in BiH – eligible. Links to your CSW work",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "National Consultants for Field Implementation, EU4People Social Protection",
-   "info": "UNICEF · Sarajevo",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Low",
-   "note": "Social protection, not construction",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Technical Supervisor (Engineering/Architecture)",
-   "info": "UN-Habitat · Niterói, Brazil",
-   "link": "https://unvacancies.org/jobs/function/engineering",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Procurement Advisor",
-   "info": "UN-Habitat · Rio de Janeiro",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-10",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
+   "status": "removed",
+   "checked": "2026-12-02"
   }
  ]
 }
