@@ -11,7 +11,7 @@
    },
    "ReliefWeb · shelter": {
     "last_ok": "",
-    "muted": "2026-11-30T1"
+    "muted": "2026-12-03T2"
    },
    "ReliefWeb · architect": {
     "last_ok": "",
@@ -26,8 +26,8 @@
     "muted": "2026-11-27T3"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-11-28",
-    "muted": "2026-11-30T1"
+    "last_ok": "2026-12-03",
+    "muted": ""
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-02",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-03",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-28",
-    "muted": "2026-11-30T1"
+    "muted": "2026-12-03T2"
    },
    "My link 1": {
     "last_ok": "2026-12-02",
@@ -71,13 +71,24 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-02",
+  "maint": "2026-12-03",
   "vcheck": "2026-12-01",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ]
  },
  "jobs": [
+  {
+   "title": "VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina",
+   "info": "via UNjobs · Bosnia and Herzegovina",
+   "link": "https://unjobs.org/vacancies/1796081351342",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (11 points)",
+   "found": "2026-12-03",
+   "status": "open",
+   "checked": "2026-12-03"
+  },
   {
    "title": "Senior Engineer, Infrastructure",
    "info": "via unvacancies · engineering",
@@ -458,10 +469,10 @@
    "link": "https://unjobs.org/vacancies/1795176082720",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg",
@@ -469,10 +480,10 @@
    "link": "https://unjobs.org/vacancies/1795253577638",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Senior Manufacturing Engineer - Component Manufacturing, San Jose, California, United States",
@@ -832,10 +843,10 @@
    "link": "https://unjobs.org/vacancies/1794736838489",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (9 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Field Engineer, Chaman, Pakistan",
@@ -843,10 +854,10 @@
    "link": "https://unjobs.org/vacancies/1794718910686",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Senior Technical Officer -WASH, Maiduguri, Nigeria",
@@ -854,10 +865,10 @@
    "link": "https://unjobs.org/vacancies/1794718889633",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (14 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "100000000784.Project Engineer, Doha",
@@ -865,10 +876,10 @@
    "link": "https://unjobs.org/vacancies/1794718864489",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "E T Consultant - Environmental Engineer, Dhaka",
@@ -876,10 +887,10 @@
    "link": "https://unjobs.org/vacancies/1794718859986",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (10 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Civil Engineer, Port Moresby",
@@ -887,10 +898,10 @@
    "link": "https://unjobs.org/vacancies/1794528078953",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Lead Biomedical Engineer",
@@ -898,10 +909,10 @@
    "link": "https://unjobs.org/vacancies/1794542481261",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "WASH Specialist",
@@ -2741,17 +2752,6 @@
    "checked": "2026-10-22"
   },
   {
-   "title": "MNCAH Data Engineering Consultant",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/mncah-data-engineering-consultant-unicef-office-of-strategy-and-evidence-integrated-health-data-anal-F-596115",
-   "deadline": "2026-10-18",
-   "fit": "High",
-   "note": "Found automatically (11 points)",
-   "found": "2026-10-09",
-   "status": "open",
-   "checked": "2026-11-29"
-  },
-  {
    "title": "WASH Supervisor - Tyre, Tyre, Lebanon",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791556268009",
@@ -2794,17 +2794,6 @@
    "found": "2026-10-09",
    "status": "removed",
    "checked": "2026-10-21"
-  },
-  {
-   "title": "Batch recruitment of 2 position: Construction Officer, NO-2, Temporary Appointment position, Ukraine (Kharkiv, Odesa)",
-   "info": "via UNICEF · construction",
-   "link": "https://jobs.unicef.org/en-us/job/596177/batch-recruitment-of-2-position-construction-officer-no2-temporary-appointment-position-ukraine-kharkiv-odesa",
-   "deadline": "2026-10-18",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-17)",
-   "found": "2026-10-09",
-   "status": "removed",
-   "checked": "2026-11-17"
   },
   {
    "title": "Facility Engineer (Civil) - NOA, Aden, Yemen",
@@ -2928,28 +2917,6 @@
    "checked": "2026-11-22"
   },
   {
-   "title": "Wash & Shelter Coordinator CAR Bouar",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791109150945",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-10-18)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-18"
-  },
-  {
-   "title": "Shelter and Settlement Coordinator (Shelter, WASH and Infrastructure Coordinator), Beirut, Lebanon",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1790951875279",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-18)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-18"
-  },
-  {
    "title": "Infrastructure Project Manager, Port Moresby, Papua New Guinea",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1790750189205",
@@ -2989,17 +2956,6 @@
    "deadline": "2026-10-30",
    "fit": "Medium",
    "note": "Deadline from listing – confirm",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Gaza Coordinator",
-   "info": "UNOPS · Gaza · P-4",
-   "link": "https://unvacancies.org/jobs/organization/unops",
-   "deadline": "2026-10-18",
-   "fit": "Medium",
-   "note": "High-risk post. Deadline from listing",
    "found": "2026-10-05",
    "status": "open",
    "checked": ""
@@ -3175,7 +3131,7 @@
    "link": "https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402",
    "deadline": "",
    "fit": "Medium",
-   "note": "Posting removed (checked 2026-12-02)",
+   "note": "EU work permit needed",
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
