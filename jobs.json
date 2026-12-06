@@ -7,7 +7,7 @@
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "",
-    "muted": "2026-12-05T3"
+    "muted": "2026-12-06T2"
    },
    "ReliefWeb · shelter": {
     "last_ok": "",
@@ -23,7 +23,7 @@
    },
    "ReliefWeb · engineer": {
     "last_ok": "",
-    "muted": "2026-12-05T3"
+    "muted": "2026-12-06T2"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-05",
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-06",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-06",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -3080,6 +3080,171 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "International Urban Design Lead Expert",
+   "info": "UN-Habitat · Remote / Baku · consultancy",
+   "link": "https://unvacancies.org/jobs/organization/un-habitat",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Deadline from listing – confirm",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Gaza Coordinator",
+   "info": "UNOPS · Gaza · P-4",
+   "link": "https://unvacancies.org/jobs/organization/unops",
+   "deadline": "2026-10-18",
+   "fit": "Medium",
+   "note": "High-risk post. Deadline from listing",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Associate Sector Specialist – Railway Infrastructure",
+   "info": "EIB · Luxembourg",
+   "link": "https://unjobs.org/skills/infrastructure-projects",
+   "deadline": "2026-10-21",
+   "fit": "Low",
+   "note": "EIB usually hires EU nationals",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Junior Housing and Urban Development Analyst",
+   "info": "UN-Habitat · Montreal · IICA-1",
+   "link": "https://unhabitat.org/join-us",
+   "deadline": "2026-10-15",
+   "fit": "Low",
+   "note": "Junior – you're overqualified",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Housing Policy Analysis and Reporting Specialist",
+   "info": "UN-Habitat · Montreal · consultancy",
+   "link": "https://unvacancies.org/jobs/organization/un-habitat",
+   "deadline": "2026-10-21",
+   "fit": "Low",
+   "note": "Policy research. Deadline from listing",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Housing Accessibility Policy and Design Specialist",
+   "info": "UN-Habitat · Montreal · consultancy",
+   "link": "https://unvacancies.org/jobs/organization/un-habitat",
+   "deadline": "2026-10-21",
+   "fit": "Medium",
+   "note": "Design/architecture angle. Deadline from listing",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Housing Accessibility Standards Specialist",
+   "info": "UN-Habitat · Montreal · consultancy",
+   "link": "https://unvacancies.org/jobs/organization/un-habitat",
+   "deadline": "2026-10-21",
+   "fit": "Medium",
+   "note": "Deadline from listing",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Construction Engineer – UNICEF Côte d'Ivoire (UN Volunteer)",
+   "info": "UNV · Korhogo",
+   "link": "https://www.impactpool.org/jobs/1239099",
+   "deadline": "2026-10-13",
+   "fit": "Low",
+   "note": "Junior UNV, French. Listings disagree on national vs international",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Project Officer (Displacement Management)",
+   "info": "IOM · Antananarivo · P",
+   "link": "https://www.iom.int/Zc8",
+   "deadline": "2026-10-08",
+   "fit": "Low",
+   "note": "Displacement/CCCM focus. French likely",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "National Lead Consultant – Field Implementation, Coordination and QA, EU4People Social Protection",
+   "info": "UNICEF · BiH, remote with travel",
+   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "National consultancy in BiH – eligible. Links to your CSW work",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "National Consultants for Field Implementation, EU4People Social Protection",
+   "info": "UNICEF · Sarajevo",
+   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
+   "deadline": "2026-10-14",
+   "fit": "Low",
+   "note": "Social protection, not construction",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Technical Supervisor (Engineering/Architecture)",
+   "info": "UN-Habitat · Niterói, Brazil",
+   "link": "https://unvacancies.org/jobs/function/engineering",
+   "deadline": "2026-10-08",
+   "fit": "Low",
+   "note": "Portuguese likely required",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Procurement Advisor",
+   "info": "UN-Habitat · Rio de Janeiro",
+   "link": "https://unvacancies.org/jobs/organization/un-habitat",
+   "deadline": "2026-10-10",
+   "fit": "Low",
+   "note": "Portuguese likely required",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
