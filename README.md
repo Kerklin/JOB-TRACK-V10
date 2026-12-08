@@ -2,13 +2,14 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**89 open jobs** (🟢 25 · 🟡 51 · ⚪ 13) · updated 2026-12-08 · checks every 5 minutes · sources working today: 4 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**94 open jobs** (🟢 26 · 🟡 55 · ⚪ 13) · updated 2026-12-08 · checks every 5 minutes · sources working today: 7 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | 🔴 6 days | 🟢 High | Needs stručni ispit (you have it) + civil engineering degree (yours is architecture) |
+| [Senior Shelter Assistant, Kharkiv, Ukraine](https://unjobs.org/vacancies/1796706534439) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (12 points) |
 | [Infrastructure Field Engineer (Consultant), Mykolaiv, Ukraine](https://unjobs.org/vacancies/1796644839186) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (15 points) |
 | [Civil Engineer Expert, Palangkaraya, Indonesia](https://unjobs.org/vacancies/1796468022874) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (11 points) |
 | [VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1796081351342) | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High | Found automatically (11 points) |
@@ -34,13 +35,17 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Architect / Civil Engineer – Building in Existing Buildings (Req 3412)](https://jobboerse.strabag.at/job-detail.php?ReqId=3412&language=AT_EN) | STRABAG · Austria | – | check | 🟢 High | Check deadline + work permit |
 | [Shelter and Settlement Coordinator (Shelter, WASH and Infrastructure)](https://unjobs.org/skills/infrastructure-projects) | Danish Refugee Council · Beirut | – | check | 🟢 High | Check deadline |
 | [Civil Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)](https://reliefweb.int/job/4240423/civil-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins) | via My link 2 | 2026-12-08 | 🔴 0 days | 🟡 Medium | Found automatically (8 points) |
+| [Specialiste Wash - RCA](https://reliefweb.int/job/4240008/specialiste-wash-rca) 🆕 | via My link 2 | 2026-12-09 | 🔴 1 days | 🟡 Medium | Found automatically (6 points) |
 | [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5248) | via unvacancies · UNOPS | 2026-12-09 | 🔴 1 days | 🟡 Medium | Found automatically (7 points) |
 | [Senior Project Manager (Infrastructure), N'Djamena, Chad](https://unjobs.org/vacancies/1795514494559) | via UNjobs · infrastructure projects | 2026-12-09 | 🔴 1 days | 🟡 Medium | Found automatically (7 points) |
+| [Program Assistant (WASH and Infrastructure)](https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure) 🆕 | via My link 2 | 2026-12-10 | 🔴 2 days | 🟡 Medium | Found automatically (6 points) |
 | [Program Assistant (WASH and Infrastructure), Marsabit Country, Kenya](https://unjobs.org/vacancies/1796212866820) | via UNjobs · construction | 2026-12-10 | 🔴 2 days | 🟡 Medium | Found automatically (6 points) |
 | [Cloud Infrastructure and DevOps Engineer – Multi-Hazard Early Warning Platform](https://unvacancies.org/jobs/cloud-infrastructure-and-devops-engineer-multi-hazard-early-warning-platform-21274439) | via unvacancies · engineering | 2026-12-14 | 🔴 6 days | 🟡 Medium | Found automatically (7 points) |
 | [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 9 days | 🟡 Medium | Found automatically (6 points) |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering)](https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438) 🆕 | via unvacancies · engineering | 2026-12-20 | 12 days | 🟡 Medium | Found automatically (9 points) |
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via My link 2 | 2026-12-31 | 23 days | 🟡 Medium | Found automatically (7 points) |
+| [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1796734651643) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (6 points) |
+| [Site Engineer (Civil), Blantyre](https://unjobs.org/vacancies/1796702459999) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (7 points) |
 | [Building Maintenance Technician](https://unjobs.org/vacancies/1796685075315) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering), Manila](https://unjobs.org/vacancies/1796623239774) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (9 points) |
 | [Civil Engineer, N'Djamena](https://unjobs.org/vacancies/1796637660296) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (9 points) |
@@ -337,14 +342,14 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · engineer | not yet |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-05 |
 | unvacancies · engineering | 2026-12-08 |
-| unvacancies · UNOPS | 2026-12-07 |
+| unvacancies · UNOPS | 2026-12-08 |
 | unvacancies · UN-Habitat | 2026-12-07 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-08 |
 | UNjobs · construction | 2026-12-08 |
-| UNjobs · infrastructure projects | 2026-12-07 |
+| UNjobs · infrastructure projects | 2026-12-08 |
 | UNOPS careers | 2026-12-07 |
 | UNICEF · construction | 2026-11-28 |
 | My link 1 | 2026-12-08 |
-| My link 2 | 2026-12-01 |
+| My link 2 | 2026-12-08 |
 
 </details>

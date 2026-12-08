@@ -3,7 +3,7 @@
   "sources": {
    "ReliefWeb · construction": {
     "last_ok": "",
-    "muted": "2026-12-07T1"
+    "muted": "2026-12-08T3"
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "",
@@ -19,7 +19,7 @@
    },
    "ReliefWeb · housing": {
     "last_ok": "",
-    "muted": "2026-12-07T1"
+    "muted": "2026-12-08T3"
    },
    "ReliefWeb · engineer": {
     "last_ok": "",
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-08",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-08",
     "muted": ""
    },
    "UNOPS careers": {
@@ -66,8 +66,8 @@
     "muted": ""
    },
    "My link 2": {
-    "last_ok": "2026-12-01",
-    "muted": "2026-12-07T1"
+    "last_ok": "2026-12-08",
+    "muted": ""
    }
   },
   "since": "2026-10-06",
@@ -78,6 +78,61 @@
   ]
  },
  "jobs": [
+  {
+   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796734651643",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
+   "title": "Senior Shelter Assistant, Kharkiv, Ukraine",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796706534439",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (12 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
+   "title": "Site Engineer (Civil), Blantyre",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796702459999",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
+   "title": "Program Assistant (WASH and Infrastructure)",
+   "info": "via My link 2",
+   "link": "https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure",
+   "deadline": "2026-12-10",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
+   "title": "Specialiste Wash - RCA",
+   "info": "via My link 2",
+   "link": "https://reliefweb.int/job/4240008/specialiste-wash-rca",
+   "deadline": "2026-12-09",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
   {
    "title": "Civil Engineer",
    "info": "via unvacancies · engineering",
