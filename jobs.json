@@ -3,7 +3,7 @@
   "sources": {
    "ReliefWeb · construction": {
     "last_ok": "",
-    "muted": "2026-12-08T3"
+    "muted": "2026-12-11T0"
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "",
@@ -19,7 +19,7 @@
    },
    "ReliefWeb · housing": {
     "last_ok": "",
-    "muted": "2026-12-08T3"
+    "muted": "2026-12-11T0"
    },
    "ReliefWeb · engineer": {
     "last_ok": "",
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "UNOPS careers": {
@@ -66,18 +66,62 @@
     "muted": ""
    },
    "My link 2": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-11",
     "muted": ""
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-10",
+  "maint": "2026-12-11",
   "vcheck": "2026-12-08",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ]
  },
  "jobs": [
+  {
+   "title": "Lead Architect",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/lead-architect-OPS-5495",
+   "deadline": "2026-12-15",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11"
+  },
+  {
+   "title": "Infrastructure Project Manager",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796878890548",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11"
+  },
+  {
+   "title": "Lead Architect, Home Based",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796896864166",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (16 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11"
+  },
+  {
+   "title": "Shelter and Social Infrastructure Consultant (Field Engineering)",
+   "info": "via My link 2",
+   "link": "https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering",
+   "deadline": "2026-12-20",
+   "fit": "Medium",
+   "note": "Found automatically (9 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11"
+  },
   {
    "title": "Chief of Section, Engineering, Naqoura, Lebanon",
    "info": "via UNjobs · construction",
@@ -546,10 +590,10 @@
    "link": "https://unjobs.org/vacancies/1795971642416",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (10 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-29",
-   "status": "open",
-   "checked": "2026-11-29"
+   "status": "removed",
+   "checked": "2026-12-11"
   },
   {
    "title": "Energy Engineer, Kiribati",
@@ -909,10 +953,10 @@
    "link": "https://reliefweb.int/job/4239012/wash-program-manager-re-advertised-syria-aleppo-idleb",
    "deadline": "2026-12-03",
    "fit": "Low",
-   "note": "Found automatically (5 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-20",
-   "status": "open",
-   "checked": "2026-11-28"
+   "status": "removed",
+   "checked": "2026-12-11"
   },
   {
    "title": "Nuclear Engineer (PRIS)(P4), IAEA Headquarters, Austria",
@@ -923,7 +967,7 @@
    "note": "Found automatically (8 points)",
    "found": "2026-11-20",
    "status": "open",
-   "checked": "2026-11-28"
+   "checked": "2026-12-11"
   },
   {
    "title": "Irrigation And Rural Infrastructure Engineer, Rome",
@@ -934,7 +978,7 @@
    "note": "Found automatically (12 points)",
    "found": "2026-11-20",
    "status": "open",
-   "checked": "2026-11-28"
+   "checked": "2026-12-11"
   },
   {
    "title": "WaSH Field Officer (Infrastructure background) - Tyre",
@@ -956,7 +1000,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-20",
    "status": "open",
-   "checked": "2026-11-28"
+   "checked": "2026-12-11"
   },
   {
    "title": "Civil Engineer",
@@ -964,10 +1008,10 @@
    "link": "https://unjobs.org/vacancies/1794996082781",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-20",
-   "status": "open",
-   "checked": "2026-11-28"
+   "status": "removed",
+   "checked": "2026-12-11"
   },
   {
    "title": "Lead Civil Engineer",
@@ -975,10 +1019,10 @@
    "link": "https://unjobs.org/vacancies/1795075281189",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-20",
-   "status": "open",
-   "checked": "2026-11-28"
+   "status": "removed",
+   "checked": "2026-12-11"
   },
   {
    "title": "Re-Advertisement: Communication Associate – EU-funded Social Protection (EU4PEOPLE) and Roma Inclusion Programmes, Communication section, 36 months, Sarajevo, Bosnia and Herzegovina (Nationals only) Office Based",
@@ -1319,7 +1363,7 @@
    "note": "Found automatically (7 points)",
    "found": "2026-11-13",
    "status": "open",
-   "checked": "2026-11-28"
+   "checked": "2026-12-11"
   },
   {
    "title": "Senior Facilities Management, Infrastructure & Sustainability Consultant",
@@ -1550,7 +1594,7 @@
    "note": "Found automatically (5 points)",
    "found": "2026-11-05",
    "status": "open",
-   "checked": "2026-11-28"
+   "checked": "2026-12-11"
   },
   {
    "title": "Project Manager (PMP Certification- Must), Kuala Lumpur, Malaysia",
@@ -2895,17 +2939,6 @@
    "checked": "2026-11-07"
   },
   {
-   "title": "Project Manager - Infrastructure (Integrated Solid Waste Management), Colombo",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791900091937",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-26)",
-   "found": "2026-10-13",
-   "status": "removed",
-   "checked": "2026-10-26"
-  },
-  {
    "title": "Environmental Engineering Specialist (Hazardous Waste Management), Dushanbe, Tajikistan",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791805833982",
@@ -2981,17 +3014,6 @@
    "found": "2026-10-09",
    "status": "removed",
    "checked": "2026-11-02"
-  },
-  {
-   "title": "Facility Engineer (Civil) - NOA, Aden, Yemen",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791522065800",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-26)",
-   "found": "2026-10-09",
-   "status": "removed",
-   "checked": "2026-10-26"
   },
   {
    "title": "Technical Program Manager, San Jose, California, United States",
