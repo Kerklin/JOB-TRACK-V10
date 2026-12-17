@@ -2,12 +2,14 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**81 open jobs** (🟢 18 · 🟡 53 · ⚪ 10) · updated 2026-12-17 · checks every 5 minutes · sources working today: 7 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**85 open jobs** (🟢 20 · 🟡 55 · ⚪ 10) · updated 2026-12-17 · checks every 5 minutes · sources working today: 7 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
+| [Senior Project Manager (Infrastructure), N'Djamena](https://unjobs.org/vacancies/1797501679549) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (11 points) |
+| [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure, Port Au Prince, Haiti](https://unjobs.org/vacancies/1797496711408) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (11 points) |
 | [Project Engineer, Paris](https://unjobs.org/vacancies/1797483697826) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (12 points) |
 | [Lead Civil Engineer, Nuku'Alofa](https://unjobs.org/vacancies/1797328869064) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (12 points) |
 | [Senior Green Housing Officer, Castries, Saint Lucia](https://unjobs.org/vacancies/1796792461925) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (16 points) |
@@ -30,6 +32,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Shelter and Social Infrastructure Consultant (Field Engineering)](https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering) | via My link 2 | 2026-12-20 | 🔴 3 days | 🟡 Medium | Found automatically (9 points) |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering)](https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438) | via unvacancies · engineering | 2026-12-20 | 🔴 3 days | 🟡 Medium | Found automatically (9 points) |
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via My link 2 | 2026-12-31 | 14 days | 🟡 Medium | Found automatically (7 points) |
+| [Field Monitoring Engineer, Multiple Duty Stations](https://unjobs.org/vacancies/1797497824566) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
+| [Civil / Construction Management Engineer, Port-au- Prince, Haiti](https://unjobs.org/vacancies/1797496717301) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [RF Infrastructure Specialist (French speaker), Barcelona, Spain](https://unjobs.org/vacancies/1797448286638) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (8 points) |
 | [Associate Civil Engineer, Kabul](https://unjobs.org/vacancies/1797415269205) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (7 points) |
 | [Construction Engineer, Cox's Bazaar, Bangladesh](https://unjobs.org/vacancies/1797354129461) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
