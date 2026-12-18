@@ -2,12 +2,15 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**77 open jobs** (🟢 18 · 🟡 51 · ⚪ 8) · updated 2026-12-18 · checks every 5 minutes · sources working today: 3 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**90 open jobs** (🟢 21 · 🟡 58 · ⚪ 11) · updated 2026-12-18 · checks every 5 minutes · sources working today: 6 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
+| [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) 🆕 | via My link 2 | 2026-12-31 | 13 days | 🟢 High | Found automatically (11 points) |
+| [Project Manager and/or Project Engineer for Power Transmission/Distribution Projects (French), Bad Homburg vor der Höhe, Germany](https://unjobs.org/vacancies/1797095232394) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (11 points) |
+| [Project Manager and/or Project Engineer for Power Transmission/Distribution Projects, Bad Homburg vor der Höhe, Germany](https://unjobs.org/vacancies/1797095231288) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (11 points) |
 | [Senior Project Manager (Infrastructure), N'Djamena](https://unjobs.org/vacancies/1797501679549) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (11 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure, Port Au Prince, Haiti](https://unjobs.org/vacancies/1797496711408) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (11 points) |
 | [Project Engineer, Paris](https://unjobs.org/vacancies/1797483697826) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (12 points) |
@@ -28,7 +31,14 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Shelter and Settlement Coordinator (Shelter, WASH and Infrastructure)](https://unjobs.org/skills/infrastructure-projects) | Danish Refugee Council · Beirut | – | check | 🟢 High | Check deadline |
 | [Shelter and Social Infrastructure Consultant (Field Engineering)](https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering) | via My link 2 | 2026-12-20 | 🔴 2 days | 🟡 Medium | Found automatically (9 points) |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering)](https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438) | via unvacancies · engineering | 2026-12-20 | 🔴 2 days | 🟡 Medium | Found automatically (9 points) |
+| [FSL Technical Assistant (Infrastructure Rehabilitation)](https://reliefweb.int/job/4242916/fsl-technical-assistant-infrastructure-rehabilitation) 🆕 | via My link 2 | 2026-12-22 | 🔴 4 days | 🟡 Medium | Found automatically (7 points) |
+| [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) 🆕 | via My link 2 | 2026-12-31 | 13 days | 🟡 Medium | Found automatically (6 points) |
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via My link 2 | 2026-12-31 | 13 days | 🟡 Medium | Found automatically (7 points) |
+| [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) 🆕 | via My link 2 | 2027-01-01 | 14 days | 🟡 Medium | Found automatically (9 points) |
+| [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (7 points) |
+| [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (7 points) |
+| [Project Engineer, Paris](https://unjobs.org/vacancies/1797570116053) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (8 points) |
+| [Consultant/Project Manager (m/f/d) with specialisation in water & sanitation sector, Bad Homburg vor der Höhe, Germany](https://unjobs.org/vacancies/1797095229793) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (9 points) |
 | [Field Monitoring Engineer, Multiple Duty Stations](https://unjobs.org/vacancies/1797497824566) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Civil / Construction Management Engineer, Port-au- Prince, Haiti](https://unjobs.org/vacancies/1797496717301) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [RF Infrastructure Specialist (French speaker), Barcelona, Spain](https://unjobs.org/vacancies/1797448286638) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (8 points) |
@@ -77,6 +87,9 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Program Director for Europe](https://habitat.wd12.myworkdayjobs.com/External/job/Bratislava-Slovakia/Program-Director-for-Europe_JR103615-1) | Habitat for Humanity · Bratislava | – | check | 🟡 Medium | Stretch role |
 | [Consultant – Field Engineer (STRONG)](https://unjobs.org/skills/infrastructure-projects) | IOM · Banjul, The Gambia | – | check | 🟡 Medium | Check deadline |
 | [WASH & Shelter Coordinator](https://unjobs.org/skills/construction) | Save the Children · Field | – | check | 🟡 Medium | Verify it's still open |
+| [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) 🆕 | via My link 2 | 2026-12-27 | 9 days | ⚪ Low | Found automatically (5 points) |
+| [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) 🆕 | via unvacancies · UNOPS | 2027-01-07 | 20 days | ⚪ Low | Found automatically (5 points) |
+| [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) 🆕 | via My link 2 | 2027-01-10 | 23 days | ⚪ Low | Found automatically (5 points) |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) 🆕 | via UNjobs · construction | – | check | ⚪ Low | Found automatically (5 points) |
 | [Civil Engineer Technical Assistant](https://unjobs.org/vacancies/1797311136247) | via UNjobs · construction | – | check | ⚪ Low | Found automatically (5 points) |
 | [Lead Structural Engineer, Home Based](https://unjobs.org/vacancies/1796371268239) | via UNjobs · infrastructure projects | – | check | ⚪ Low | Found automatically (5 points) |
@@ -332,14 +345,14 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · engineer | not yet |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-17 |
 | unvacancies · engineering | 2026-12-17 |
-| unvacancies · UNOPS | 2026-12-11 |
+| unvacancies · UNOPS | 2026-12-18 |
 | unvacancies · UN-Habitat | 2026-12-18 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-18 |
 | UNjobs · construction | 2026-12-17 |
-| UNjobs · infrastructure projects | 2026-12-11 |
+| UNjobs · infrastructure projects | 2026-12-18 |
 | UNOPS careers | 2026-12-18 |
 | UNICEF · construction | 2026-11-28 |
 | My link 1 | 2026-12-17 |
-| My link 2 | 2026-12-11 |
+| My link 2 | 2026-12-18 |
 
 </details>
