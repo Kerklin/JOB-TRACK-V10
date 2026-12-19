@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**82 open jobs** (🟢 20 · 🟡 53 · ⚪ 9) · updated 2026-12-19 · checks every 5 minutes · sources working today: 3 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**83 open jobs** (🟢 20 · 🟡 54 · ⚪ 9) · updated 2026-12-19 · checks every 5 minutes · sources working today: 5 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -34,6 +34,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) 🆕 | via My link 2 | 2026-12-31 | 12 days | 🟡 Medium | Found automatically (6 points) |
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via My link 2 | 2026-12-31 | 12 days | 🟡 Medium | Found automatically (7 points) |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) 🆕 | via My link 2 | 2027-01-01 | 13 days | 🟡 Medium | Found automatically (9 points) |
+| [National Project Coordinator, Sarajevo](https://unjobs.org/vacancies/1797656527470) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (7 points) |
 | [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (7 points) |
 | [Project Engineer, Paris](https://unjobs.org/vacancies/1797570116053) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (8 points) |
@@ -339,11 +340,11 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · architect | not yet |
 | ReliefWeb · housing | not yet |
 | ReliefWeb · engineer | not yet |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-18 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-19 |
 | unvacancies · engineering | 2026-12-19 |
 | unvacancies · UNOPS | 2026-12-18 |
 | unvacancies · UN-Habitat | 2026-12-18 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-18 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-19 |
 | UNjobs · construction | 2026-12-19 |
 | UNjobs · infrastructure projects | 2026-12-18 |
 | UNOPS careers | 2026-12-18 |
