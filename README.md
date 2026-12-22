@@ -2,12 +2,13 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**89 open jobs** (🟢 21 · 🟡 59 · ⚪ 9) · updated 2026-12-22 · checks every 5 minutes · sources working today: 8 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**91 open jobs** (🟢 22 · 🟡 60 · ⚪ 9) · updated 2026-12-22 · checks every 5 minutes · sources working today: 10 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
+| [VA26P202V01 Project Manager (IP3)](https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3) 🆕 | via ReliefWeb · Bosnia and Herzegovina | 2026-12-31 | 9 days | 🟢 High | Found automatically (18 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via My link 2 | 2026-12-31 | 9 days | 🟢 High | Found automatically (11 points) |
 | [Quality Assurance/Quality Control Engineer, Freetown](https://unjobs.org/vacancies/1797904861840) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (10 points) |
 | [National Project Engineer, Damascus](https://unjobs.org/vacancies/1797861643420) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (17 points) |
@@ -34,6 +35,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via My link 2 | 2026-12-31 | 9 days | 🟡 Medium | Found automatically (7 points) |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via My link 2 | 2027-01-01 | 10 days | 🟡 Medium | Found automatically (9 points) |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) 🆕 | via unvacancies · engineering | 2027-01-04 | 13 days | 🟡 Medium | Found automatically (9 points) |
+| [Project Manager (IP3), Sarajevo](https://unjobs.org/vacancies/1797849486258) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟡 Medium | Found automatically (7 points) |
 | [Individual Consultant: Water Supply Engineering Consultant (Climate & Disaster Resilient Recovery), 3 months, Kathmandu, Nepal (Only for Nepalese Nationals)](https://unjobs.org/vacancies/1797915728291) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Senior Programme Assistant Engineer ( Shelter and Infrastructure), Nairobi](https://unjobs.org/vacancies/1797847240561) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (9 points) |
 | [Project Manager (Implementation), Mitrovica, Kosovo](https://unjobs.org/vacancies/1797847265238) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (7 points) |
@@ -340,11 +342,11 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · architect | not yet |
 | ReliefWeb · housing | not yet |
 | ReliefWeb · engineer | not yet |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-20 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-22 |
 | unvacancies · engineering | 2026-12-22 |
 | unvacancies · UNOPS | 2026-12-22 |
 | unvacancies · UN-Habitat | 2026-12-22 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-20 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-22 |
 | UNjobs · construction | 2026-12-22 |
 | UNjobs · infrastructure projects | 2026-12-22 |
 | UNOPS careers | 2026-12-22 |
