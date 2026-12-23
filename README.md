@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**94 open jobs** (🟢 25 · 🟡 60 · ⚪ 9) · updated 2026-12-23 · checks every 5 minutes · sources working today: 5 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**95 open jobs** (🟢 26 · 🟡 60 · ⚪ 9) · updated 2026-12-23 · checks every 5 minutes · sources working today: 5 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -10,6 +10,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|---|---|---|---|
 | [VA26P202V01 Project Manager (IP3)](https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3) 🆕 | via ReliefWeb · Bosnia and Herzegovina | 2026-12-31 | 8 days | 🟢 High | Found automatically (18 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via My link 2 | 2026-12-31 | 8 days | 🟢 High | Found automatically (11 points) |
+| [WASH Officer (ESMP/Monitoring), NO-2, FT, #00139409, Kyiv, Ukraine](https://unjobs.org/vacancies/1798045254158) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (13 points) |
 | [Technical Advisor II Coordinator - Sindh Housing Recovery and Reconstruction Platform (SHRRP), Karachi, Pakistan](https://unjobs.org/vacancies/1798002080178) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (11 points) |
 | [National Project Officer (WASH), Cox's Bazar, Bangladesh](https://unjobs.org/vacancies/1798005658021) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (13 points) |
 | [Civil Engineer QA / QC / OSH Compliance Officer, Port au Prince, Haiti](https://unjobs.org/vacancies/1798002114441) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (13 points) |
