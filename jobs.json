@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "",
-    "muted": "2026-12-23T1"
+    "muted": "2026-12-23T2"
    },
    "ReliefWeb · housing": {
     "last_ok": "",
@@ -78,6 +78,17 @@
   ]
  },
  "jobs": [
+  {
+   "title": "Technical Advisor II Coordinator - Sindh Housing Recovery and Reconstruction Platform (SHRRP), Karachi, Pakistan",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798002080178",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (11 points)",
+   "found": "2026-12-23",
+   "status": "open",
+   "checked": "2026-12-23"
+  },
   {
    "title": "Project Manager (Infrastructure)",
    "info": "via unvacancies · engineering",
