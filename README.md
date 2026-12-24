@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**99 open jobs** (🟢 27 · 🟡 61 · ⚪ 11) · updated 2026-12-24 · checks every 5 minutes · sources working today: 6 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**100 open jobs** (🟢 28 · 🟡 61 · ⚪ 11) · updated 2026-12-24 · checks every 5 minutes · sources working today: 6 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -10,6 +10,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|---|---|---|---|
 | [VA26P202V01 Project Manager (IP3)](https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3) 🆕 | via ReliefWeb · Bosnia and Herzegovina | 2026-12-31 | 🔴 7 days | 🟢 High | Found automatically (18 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via My link 2 | 2026-12-31 | 🔴 7 days | 🟢 High | Found automatically (11 points) |
+| [Water Engineering Design and Contract Management Specialist](https://unjobs.org/vacancies/1798135243406) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (11 points) |
 | [Shelter & Settlements and Infrastructure Advisor](https://unjobs.org/vacancies/1798111600419) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (18 points) |
 | [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (10 points) |
 | [WASH Officer (ESMP/Monitoring), NO-2, FT, #00139409, Kyiv, Ukraine](https://unjobs.org/vacancies/1798045254158) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (13 points) |
