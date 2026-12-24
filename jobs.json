@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "",
-    "muted": "2026-12-23T3"
+    "muted": "2026-12-24T2"
    },
    "ReliefWeb · housing": {
     "last_ok": "",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -62,7 +62,7 @@
     "muted": "2026-12-22T3"
    },
    "My link 1": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "My link 2": {
@@ -78,6 +78,28 @@
   ]
  },
  "jobs": [
+  {
+   "title": "Water Engineering Design and Contract Management Specialist",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/water-engineering-design-and-contract-management-specialist-t-291031",
+   "deadline": "2027-01-09",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-24",
+   "status": "open",
+   "checked": "2026-12-24"
+  },
+  {
+   "title": "Shelter & Settlements and Infrastructure Advisor",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798111600419",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (18 points)",
+   "found": "2026-12-24",
+   "status": "open",
+   "checked": "2026-12-24"
+  },
   {
    "title": "Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa",
    "info": "via UNjobs · infrastructure projects",

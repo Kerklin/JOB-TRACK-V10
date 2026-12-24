@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**97 open jobs** (🟢 26 · 🟡 61 · ⚪ 10) · updated 2026-12-24 · checks every 5 minutes · sources working today: 3 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**99 open jobs** (🟢 27 · 🟡 61 · ⚪ 11) · updated 2026-12-24 · checks every 5 minutes · sources working today: 6 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -10,6 +10,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|---|---|---|---|
 | [VA26P202V01 Project Manager (IP3)](https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3) 🆕 | via ReliefWeb · Bosnia and Herzegovina | 2026-12-31 | 🔴 7 days | 🟢 High | Found automatically (18 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via My link 2 | 2026-12-31 | 🔴 7 days | 🟢 High | Found automatically (11 points) |
+| [Shelter & Settlements and Infrastructure Advisor](https://unjobs.org/vacancies/1798111600419) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (18 points) |
 | [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | Found automatically (10 points) |
 | [WASH Officer (ESMP/Monitoring), NO-2, FT, #00139409, Kyiv, Ukraine](https://unjobs.org/vacancies/1798045254158) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (13 points) |
 | [Technical Advisor II Coordinator - Sindh Housing Recovery and Reconstruction Platform (SHRRP), Karachi, Pakistan](https://unjobs.org/vacancies/1798002080178) 🆕 | via UNjobs · construction | – | check | 🟢 High | Found automatically (11 points) |
@@ -98,6 +99,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) | via My link 2 | 2026-12-27 | 🔴 3 days | ⚪ Low | Found automatically (5 points) |
 | [Civil Engineer QA / QC / OSH Compliance Officer](https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer) 🆕 | via My link 2 | 2026-12-31 | 🔴 7 days | ⚪ Low | Found automatically (5 points) |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 14 days | ⚪ Low | Found automatically (5 points) |
+| [Water Engineering Design and Contract Management Specialist](https://unvacancies.org/jobs/water-engineering-design-and-contract-management-specialist-t-291031) 🆕 | via unvacancies · engineering | 2027-01-09 | 16 days | ⚪ Low | Found automatically (5 points) |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via My link 2 | 2027-01-10 | 17 days | ⚪ Low | Found automatically (5 points) |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low | Found automatically (5 points) |
 | [Civil Engineer Technical Assistant](https://unjobs.org/vacancies/1797311136247) | via UNjobs · construction | – | check | ⚪ Low | Found automatically (5 points) |
@@ -343,15 +345,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · housing | not yet |
 | ReliefWeb · engineer | not yet |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-22 |
-| unvacancies · engineering | 2026-12-23 |
+| unvacancies · engineering | 2026-12-24 |
 | unvacancies · UNOPS | 2026-12-24 |
 | unvacancies · UN-Habitat | 2026-12-23 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-22 |
-| UNjobs · construction | 2026-12-23 |
+| UNjobs · construction | 2026-12-24 |
 | UNjobs · infrastructure projects | 2026-12-24 |
 | UNOPS careers | 2026-12-23 |
 | UNICEF · construction | 2026-11-28 |
-| My link 1 | 2026-12-23 |
+| My link 1 | 2026-12-24 |
 | My link 2 | 2026-12-24 |
 
 </details>
