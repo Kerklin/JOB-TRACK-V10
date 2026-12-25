@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**97 open jobs** (🟢 25 · 🟡 61 · ⚪ 11) · updated 2026-12-25 · checks every 5 minutes · sources working today: 8 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**98 open jobs** (🟢 25 · 🟡 62 · ⚪ 11) · updated 2026-12-25 · checks every 5 minutes · sources working today: 8 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -38,6 +38,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via My link 2 | 2027-01-01 | 🔴 7 days | 🟡 Medium | Found automatically (9 points) |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) | via unvacancies · engineering | 2027-01-04 | 10 days | 🟡 Medium | Found automatically (9 points) |
 | [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609) 🆕 | via unvacancies · engineering | 2027-01-10 | 16 days | 🟡 Medium | Found automatically (7 points) |
+| [Facilities Coordination Officer, Doha](https://unjobs.org/vacancies/1798174877498) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Network Engineer, IAEA Headquarters, Vienna, Austria](https://unjobs.org/vacancies/1798002113604) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Senior Project Manager (Implementation), Mogadishu](https://unjobs.org/vacancies/1797948072323) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (7 points) |
 | [Project Associate (Sanitation, WASH), Cox's Bazar, Bangladesh](https://unjobs.org/vacancies/1798005657528) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (8 points) |
