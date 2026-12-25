@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**97 open jobs** (🟢 25 · 🟡 61 · ⚪ 11) · updated 2026-12-25 · checks every 5 minutes · sources working today: 5 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**97 open jobs** (🟢 25 · 🟡 61 · ⚪ 11) · updated 2026-12-25 · checks every 5 minutes · sources working today: 8 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -343,14 +343,14 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · engineer | not yet |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-22 |
 | unvacancies · engineering | 2026-12-25 |
-| unvacancies · UNOPS | 2026-12-24 |
+| unvacancies · UNOPS | 2026-12-25 |
 | unvacancies · UN-Habitat | 2026-12-25 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-22 |
 | UNjobs · construction | 2026-12-25 |
-| UNjobs · infrastructure projects | 2026-12-24 |
+| UNjobs · infrastructure projects | 2026-12-25 |
 | UNOPS careers | 2026-12-25 |
 | UNICEF · construction | 2026-11-28 |
 | My link 1 | 2026-12-25 |
-| My link 2 | 2026-12-24 |
+| My link 2 | 2026-12-25 |
 
 </details>
