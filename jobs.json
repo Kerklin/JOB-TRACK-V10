@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "",
-    "muted": "2026-12-25T3"
+    "muted": "2026-12-26T3"
    },
    "ReliefWeb · housing": {
     "last_ok": "",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -62,7 +62,7 @@
     "muted": "2026-12-22T3"
    },
    "My link 1": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "muted": ""
    },
    "My link 2": {
@@ -78,6 +78,50 @@
   ]
  },
  "jobs": [
+  {
+   "title": "Senior/Staff Project Manager, San Jose",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280561429",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
+  {
+   "title": "Senior/Staff Project Engineer, San José",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280561185",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
+  {
+   "title": "Senior/Staff Compliance Engineer, San José",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280560681",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
+  {
+   "title": "Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280556053",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
   {
    "title": "Facilities Coordination Officer, Doha",
    "info": "via UNjobs · construction",
