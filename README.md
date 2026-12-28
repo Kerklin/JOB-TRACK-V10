@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**96 open jobs** (🟢 22 · 🟡 64 · ⚪ 10) · updated 2026-12-28 · checks every 5 minutes · sources working today: 5 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**97 open jobs** (🟢 22 · 🟡 65 · ⚪ 10) · updated 2026-12-28 · checks every 5 minutes · sources working today: 5 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -33,6 +33,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via My link 2 | 2026-12-31 | 🔴 3 days | 🟡 Medium | Found automatically (6 points) |
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via My link 2 | 2026-12-31 | 🔴 3 days | 🟡 Medium | Found automatically (7 points) |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via My link 2 | 2027-01-01 | 🔴 4 days | 🟡 Medium | Found automatically (9 points) |
+| [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1798473666288) 🆕 | via UNjobs · infrastructure projects | 2027-01-02 | 🔴 5 days | 🟡 Medium | Found automatically (8 points) |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) | via unvacancies · engineering | 2027-01-04 | 🔴 7 days | 🟡 Medium | Found automatically (9 points) |
 | [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609) | via unvacancies · engineering | 2027-01-10 | 13 days | 🟡 Medium | Found automatically (7 points) |
 | [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (8 points) |
