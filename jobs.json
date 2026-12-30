@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "",
-    "muted": "2026-12-30T1"
+    "muted": "2026-12-30T3"
    },
    "ReliefWeb · housing": {
     "last_ok": "",
@@ -78,6 +78,39 @@
   ]
  },
  "jobs": [
+  {
+   "title": "Local Schools Renovation Consultant (for Surkhandarya region)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/local-schools-renovation-consultant-for-surkhandarya-region-IC-52805",
+   "deadline": "2027-01-11",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-30",
+   "status": "open",
+   "checked": "2026-12-30"
+  },
+  {
+   "title": "International School WASH Consultant (office based with travel for 12 months)",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798650052021",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-30",
+   "status": "open",
+   "checked": "2026-12-30"
+  },
+  {
+   "title": "Engineer, Kyiv",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798646497294",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-30",
+   "status": "open",
+   "checked": "2026-12-30"
+  },
   {
    "title": "Social Infrastructure Engineer",
    "info": "via unvacancies · engineering",

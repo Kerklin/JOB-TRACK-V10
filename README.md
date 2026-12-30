@@ -2,7 +2,7 @@
 
 > ⚠️ **Update needed in jobs.yml: actions/checkout@v6 → @v7**
 
-**96 open jobs** (🟢 23 · 🟡 62 · ⚪ 11) · updated 2026-12-30 · checks every 5 minutes · sources working today: 7 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
+**99 open jobs** (🟢 23 · 🟡 65 · ⚪ 11) · updated 2026-12-30 · checks every 5 minutes · sources working today: 7 of 17 · 🌐 **[Open the web page](https://kerklin.github.io/JOB-TRACK-V10/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting
 
@@ -37,7 +37,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1798473666288) 🆕 | via UNjobs · infrastructure projects | 2027-01-02 | 🔴 3 days | 🟡 Medium | Found automatically (8 points) |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) | via unvacancies · engineering | 2027-01-04 | 🔴 5 days | 🟡 Medium | Found automatically (9 points) |
 | [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609) | via unvacancies · engineering | 2027-01-10 | 11 days | 🟡 Medium | Found automatically (7 points) |
+| [Local Schools Renovation Consultant (for Surkhandarya region)](https://unvacancies.org/jobs/local-schools-renovation-consultant-for-surkhandarya-region-IC-52805) 🆕 | via unvacancies · engineering | 2027-01-11 | 12 days | 🟡 Medium | Found automatically (7 points) |
 | [Social Infrastructure Engineer](https://unvacancies.org/jobs/social-infrastructure-engineer-IC-52824) 🆕 | via unvacancies · engineering | 2027-01-12 | 13 days | 🟡 Medium | Found automatically (6 points) |
+| [International School WASH Consultant (office based with travel for 12 months)](https://unjobs.org/vacancies/1798650052021) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (8 points) |
+| [Engineer, Kyiv](https://unjobs.org/vacancies/1798646497294) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | Found automatically (6 points) |
 | [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (8 points) |
 | [WASH Officer, Hamah, Syria](https://unjobs.org/vacancies/1798434057051) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | Found automatically (6 points) |
